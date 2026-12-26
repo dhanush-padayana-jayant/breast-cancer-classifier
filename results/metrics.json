@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "n_train": 455,
+  "n_test": 114,
+  "cv_auc": {
+    "logistic_regression": {
+      "mean_auc": 0.9959,
+      "std": 0.005
+    },
+    "svm_rbf": {
+      "mean_auc": 0.9956,
+      "std": 0.0048
+    },
+    "random_forest": {
+      "mean_auc": 0.9904,
+      "std": 0.0072
+    }
+  },
+  "best_model": "logistic_regression",
+  "best_params": {
+    "logisticregression__C": 1
+  },
+  "test_auc": 0.9954,
+  "test_accuracy": 0.9825,
+  "test_recall_malignant": 0.9762,
+  "test_precision_malignant": 0.9762
+}
